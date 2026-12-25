@@ -2,7 +2,7 @@
 
 ## Demo
 
-<!-- Add your demo video or screenshots here -->
+![Project Demo](demo.gif)
 
 ## Overview
 
