@@ -86,7 +86,6 @@ rag_backend  | http://0.0.0.0:8000
 
 - **Frontend:** http://localhost:3000
 - **Backend API:** http://localhost:8000
-- **API Documentation:** http://localhost:8000/docs
 
 ## What I Learned
 
