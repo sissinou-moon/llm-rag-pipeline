@@ -1,0 +1,43 @@
+PC HARDWARE LAB: THREE USED-DESKTOP CONFIGURATIONS
+Version: 1.1 | Fictional buying and testing records | Updated: 2026-12-08
+
+All prices and seller details below are fictional examples for RAG testing.
+
+Build A: Budget gaming
+CPU: Intel Core i3-12100F
+GPU: Radeon RX 6600 XT 8 GB
+Memory: 16 GB DDR4
+Storage: 512 GB NVMe SSD
+Motherboard: H610M
+Power supply: 600 W, 80 Plus rated
+Asking price: 125,000 DZD
+
+Build B: Balanced gaming and productivity
+CPU: AMD Ryzen 5 5600
+GPU: GeForce RTX 3050 8 GB
+Memory: 32 GB DDR4
+Storage: 1 TB NVMe SSD
+Motherboard: B550
+Power supply: 650 W, 80 Plus Bronze
+Asking price: 142,000 DZD
+
+Build C: Older high-end graphics
+CPU: AMD Ryzen 5 3600
+GPU: GeForce RTX 2070
+Memory: 16 GB DDR4
+Storage: 512 GB SATA SSD
+Motherboard: B450
+Power supply: 650 W, 80 Plus Bronze
+Asking price: 138,000 DZD
+
+Inspection checklist
+Before buying a used desktop, verify that the machine boots reliably, memory passes a test, storage SMART data is acceptable, and the GPU completes a sustained load test without artifacts or abnormal shutdowns. Check the exact power-supply model rather than relying only on its wattage or efficiency label.
+
+Storage warning
+A drive that disappears intermittently from BIOS should not be treated as healthy merely because it works after reconnecting the cable. Record SMART attributes, inspect SATA power and data connections, and test with a known-good cable and port. Back up important data before stress testing a questionable drive.
+
+Resale calculation
+Expected margin is not simply selling price minus purchase price. Include delivery, cleaning, replacement parts, platform fees, and the risk of returns. A seller targeting a 15,000 DZD gross margin should calculate a minimum purchase price after subtracting all expected costs.
+
+Comparison note
+Build A has the lowest asking price. Build B has the most memory and the largest SSD. Build C has the strongest GPU of the three in this fictional comparison, but its older platform and SATA storage should be considered.

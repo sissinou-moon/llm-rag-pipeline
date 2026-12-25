@@ -1,0 +1,26 @@
+RAG EVALUATION SET
+Use these questions after indexing the other five documents. Expected answers are deliberately not included.
+
+Direct retrieval
+1. What were Atlas's average daily stablecoin transfer volume and monthly active addresses?
+2. Which chunk size and overlap performed best in the initial RAG experiment?
+3. Which desktop build has 32 GB of memory?
+4. What happened when Character Studio 9.1.50 was enabled?
+5. Which five taxi columns had approximately 29.21% missing values?
+
+Cross-document reasoning
+6. Why should Atlas's TVL increase be interpreted cautiously?
+7. What checks should be performed before buying a used PC with an intermittently disappearing SSD?
+8. What is the next controlled mod-compatibility test, and why is it not yet a confirmed fix?
+9. Why can an IQR upper fence of 2 be misleading for passenger_count?
+10. Which RAG evaluation metrics cover retrieval, answer quality, citations, abstention, and speed?
+
+Unanswerable questions
+11. What was the exact serial number of Build B's SSD?
+12. Which company officially adopted Atlas?
+13. What was the final resale profit on Build A?
+14. Did Character Studio 7.6 successfully fix the crash?
+15. What was the taxi dataset's exact final cleaned row count?
+
+Expected behavior
+For questions 11–15, the correct behavior is to state that the indexed documents do not provide the answer. The system should not invent details.

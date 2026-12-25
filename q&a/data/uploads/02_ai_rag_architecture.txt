@@ -1,0 +1,33 @@
+ENGINEERING NOTE: DESIGNING A SMALL RAG ASSISTANT
+Version: 2.0 | Internal technical note | Updated: 2026-12-05
+
+Objective
+Build a local retrieval-augmented generation assistant that answers questions from a private document collection and cites the documents used.
+
+Pipeline
+1. Ingestion: load PDF, Markdown, and TXT files.
+2. Normalization: remove repeated headers and footers, preserve headings, and extract metadata.
+3. Chunking: split text into semantically coherent passages. A starting experiment uses 500-token chunks with 80-token overlap.
+4. Embedding: convert chunks into vectors.
+5. Indexing: store vectors and metadata in a vector database.
+6. Retrieval: retrieve the top candidates using semantic similarity.
+7. Reranking: optionally reorder candidates using a cross-encoder.
+8. Generation: give the model the question and retrieved context.
+9. Grounding: instruct the model to say when the evidence is insufficient and return source references.
+
+Chunking experiment
+The engineering team compared three configurations:
+- A: 250 tokens, 40-token overlap.
+- B: 500 tokens, 80-token overlap.
+- C: 900 tokens, 120-token overlap.
+
+Configuration B produced the best balance in the first test set. Configuration A sometimes separated definitions from their explanations. Configuration C occasionally retrieved unrelated paragraphs because each chunk covered too many subjects. This is not a universal result; the team must repeat the experiment on its own documents.
+
+Failure modes
+A high similarity score does not guarantee that a passage answers the question. Retrieval can miss a relevant passage, return outdated information, or combine two similar entities. The generator can also make unsupported claims even when retrieval is correct.
+
+Evaluation
+Measure retrieval recall@k, answer correctness, citation precision, abstention quality, and latency. Keep a test set separate from the documents used to tune chunking and prompts.
+
+Example policy
+If the retrieved context does not contain the requested fact, respond: "I couldn't find that information in the indexed documents." Do not fill the gap using assumptions.

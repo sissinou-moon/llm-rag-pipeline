@@ -1,0 +1,36 @@
+GAME MODDING INCIDENT REPORT: VERSION COMPATIBILITY
+Version: 1.0 | Fictional game and mod case | Updated: 2026-12-10
+
+Game: Ashen Frontier
+Current game version: 1.14
+Mod loader: Frontier Mod Manager (FMM) 3.3.10
+
+Incident
+After the game updated from 1.12 to 1.14, the mod splash screen appeared and the game closed before reaching the main menu. The player initially suspected a corrupted save, but a clean launch without mods worked normally.
+
+Installed components
+- Character Studio 9.1.50, built for FMM 2.9.
+- Voice Pack: Female Ranger 4.0, tested by its author on game version 1.07.
+- FMM 3.3.10, installed after the game update.
+
+Diagnosis
+The evidence points to a compatibility problem rather than proving save corruption. The character editor was built for an older mod-manager branch. The voice pack's published test version is much older than the installed game version. Neither fact alone proves which component caused the crash.
+
+Safe troubleshooting sequence
+1. Back up the save directory.
+2. Launch the unmodified game and confirm it reaches the menu.
+3. Disable all mods and confirm the manager is not injecting old plugins.
+4. Check each mod's supported game and loader versions.
+5. Add one mod at a time, restarting after each change.
+6. Keep a record of the exact versions tested and the result.
+7. Do not overwrite the only save backup during troubleshooting.
+
+Test log
+Clean game: launches.
+FMM only: launches.
+Character Studio 9.1.50: exits during startup.
+Voice Pack 4.0 alone: reaches menu, but voice lines were not fully tested.
+Character Studio 7.6: not yet tested.
+
+Conclusion
+The next controlled test is Character Studio 7.6 with FMM 3.3.10, with the voice pack disabled. The team must not describe this as a confirmed fix until the test is completed.

@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+pypdf
+langchain_text_splitters
+pydantic_settings 
+requests
+chromadb
+python-multipart

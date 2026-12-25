@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-paper: #f6f3ec;
+  --color-surface: #fcfbf7;
+  --color-surface-muted: #ede8de;
+  --color-ink: #1e1d1a;
+  --color-ink-secondary: #5e5a52;
+  --color-ink-tertiary: #8a8479;
+  --color-rule: #ddd7ca;
+  --color-rule-strong: #c5bdad;
+  --color-accent: #234236;
+  --color-accent-hover: #1b342a;
+  --color-accent-soft: #e7efea;
+  --color-rust: #9f3a26;
+  --color-rust-soft: #f6e9e6;
+  --color-amber: #a86a1c;
+  --color-amber-ink: #7a4b10;
+  --color-amber-soft: #faf3e4;
+  --color-amber-border: #e5d2ad;
+
+  --font-sans: var(--font-plex-sans), "Segoe UI", system-ui, sans-serif;
+  --font-serif: var(--font-newsreader), Georgia, Cambria, serif;
+  --font-mono: var(--font-plex-mono), ui-monospace, SFMono-Regular, monospace;
+}
+
+html,
+body {
+  background-color: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  min-height: 100dvh;
+  background-image: radial-gradient(rgba(30, 29, 26, 0.035) 0.75px, transparent 0.75px);
+  background-size: 20px 20px;
+}
+
+::selection {
+  background-color: #d6e4dc;
+  color: #162a22;
+}
+
+@keyframes gentle-pulse {
+  0%,
+  100% {
+    opacity: 0.45;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+.animate-gentle-pulse {
+  animation: gentle-pulse 1.6s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-gentle-pulse {
+    animation: none;
+    opacity: 0.85;
+  }
+}

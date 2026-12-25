@@ -1,0 +1,29 @@
+CRYPTO RESEARCH BRIEF: NETWORK ADOPTION AND TOKEN VALUE
+Version: 1.2 | Fictional research case study | Updated: 2026-11-30
+
+Purpose
+This document explains how to evaluate whether blockchain network usage may create durable demand for a token. All project names and figures in this case study are fictional.
+
+Network: Atlas
+Atlas is a smart-contract network designed for financial applications. During October, it recorded 8.4 million transactions, 1.2 million monthly active addresses, and $2.1 billion in average daily stablecoin transfer volume. These figures do not prove that the ATLS token is undervalued.
+
+Token utility
+ATLS is used for transaction fees, staking, and validator bonding. Users may pay fees in ATLS, but an application can sponsor fees for its users. Therefore, high application activity does not always translate directly into high token purchases.
+
+Adoption indicators
+The research team tracks:
+- Active users, while checking whether activity comes from bots or repeated addresses.
+- Fees paid by users, not just transaction count.
+- Stablecoin supply and transfer volume.
+- TVL, while separating organic deposits from incentive-driven deposits.
+- Developer activity and the number of applications retaining users after incentives end.
+- Validator participation and staking concentration.
+
+Important distinction
+A network can be technically successful while its token performs poorly. Token value depends on value capture, supply changes, unlock schedules, demand, and market expectations. Network usage is evidence to investigate, not a guaranteed price signal.
+
+Case comparison
+Atlas introduced a 90-day liquidity incentive program. TVL increased 38%, but fee revenue increased only 4%. The team considers this a warning that some of the TVL growth may be incentive-sensitive. The next review should compare deposits after the incentives expire.
+
+Questions this document can answer
+What metrics does the Atlas team track? Why does rising TVL not automatically prove token value? What happened during the incentive program?

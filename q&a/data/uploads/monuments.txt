@@ -1,0 +1,5 @@
+The Eiffel Tower is in Paris, France. It was built in 1889.
+
+The Colosseum is in Rome, Italy. It was completed in 80 AD.
+
+The Great Wall of China is one of the longest structures in the world.

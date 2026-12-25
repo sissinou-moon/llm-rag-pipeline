@@ -1,0 +1,37 @@
+DATA SCIENCE NOTE: JANUARY TAXI TRIP CLEANING
+Version: 1.3 | Fictionalized project notes | Updated: 2026-12-12
+
+Dataset
+The project analyzes one month of yellow taxi trips. The raw file is stored in Parquet format. The goal is to prepare a reliable dataset for exploratory analysis, not to remove every unusual observation.
+
+Initial checks
+Inspect row count, column names, data types, missing-value percentages, duplicate rows, date ranges, and basic distributions before modifying the data. Save a checkpoint before each major cleaning step so that decisions can be reversed.
+
+Missing values
+In the initial inspection, passenger_count, ratecode_id, store_and_fwd_flag, congestion_surcharge, and airport_fee each had 29.21% missing values. Similar missing percentages do not imply that the columns have the same cause of missingness. Investigate each field and document whether missing means unknown, not applicable, or absent from the source.
+
+Outliers and IQR
+For a numeric column, IQR = Q3 - Q1. The common upper fence is Q3 + 1.5 × IQR and the lower fence is Q1 - 1.5 × IQR. These fences flag potential outliers; they do not prove that a row is invalid.
+
+If Q1 and Q3 are both 2 for passenger_count, IQR is zero and the upper fence is 2. This may flag every value above 2, even though larger passenger groups can be legitimate. Do not apply IQR filtering blindly to categorical-like or bounded fields.
+
+Date columns
+A timestamp later than the expected month may indicate a parsing problem, timezone issue, or genuinely invalid record. Verify the source specification before deleting it.
+
+Zero and negative values
+A zero fare or negative fare deserves investigation, but it should not automatically be removed without checking trip type, refunds, corrections, and related total fields. One observed row had fare_amount equal to zero and total_amount equal to zero; the row was marked for review, not automatically deleted.
+
+Recommended workflow
+1. Profile the raw dataset.
+2. Standardize column names.
+3. Validate types and date ranges.
+4. Investigate missingness.
+5. Check duplicates.
+6. Define domain-specific validity rules.
+7. Flag suspicious observations.
+8. Remove only records supported by documented rules.
+9. Save a checkpoint and compare row counts after each operation.
+10. Visualize distributions before and after cleaning.
+
+Reporting principle
+Every cleaning decision should state the rule, the number of affected rows, and the reason for keeping or removing them.
